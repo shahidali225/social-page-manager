@@ -152,8 +152,12 @@ $("viewAll").addEventListener("click", () => {
   $("recentPosts").scrollIntoView({ behavior: "smooth" });
 });
 
+
+const API_URL = "https://social-page-manager-api.daltiri890.workers.dev";
+
 $("connectBtn").addEventListener("click", () => {
-  alert("Facebook OAuth integration will be added after backend configuration.");
+  window.location.href = API_URL + "/api/auth/login";
 });
+
 
 renderPosts();
