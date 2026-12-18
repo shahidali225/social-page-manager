@@ -155,8 +155,11 @@ $("viewAll").addEventListener("click", () => {
 
 const API_URL = "https://social-page-manager-api.daltiri890.workers.dev";
 
+console.log("SOCIAL MANAGER NEW VERSION LOADED");
+
 $("connectBtn").addEventListener("click", () => {
-  window.location.href = API_URL + "/api/auth/login";
+  window.location.href =
+    "https://social-page-manager-api.daltiri890.workers.dev/api/auth/login";
 });
 
 
