@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101828">
+  <title>Social Page Manager</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="logo">S</div>
+      <div>
+        <h2>Social Manager</h2>
+        <small>Management Studio</small>
+      </div>
+    </div>
+
+    <div class="menu-title">WORKSPACE</div>
+    <button class="nav active" data-page="dashboard">▦ Dashboard</button>
+    <button class="nav" data-page="posts">▤ Posts</button>
+    <button class="nav" data-page="insights">▥ Insights</button>
+    <button class="nav" data-page="comments">▣ Comments</button>
+    <button class="nav" data-page="audience">♙ Audience</button>
+
+    <div class="menu-title">SETTINGS</div>
+    <button class="nav" data-page="accounts">♧ Accounts</button>
+    <button class="nav" data-page="settings">⚙ Settings</button>
+
+    <div class="sidebar-bottom">
+      <div class="user-avatar">SA</div>
+      <div>
+        <b>Admin</b>
+        <small>Workspace Owner</small>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn">☰</button>
+      <h3>Social Manager</h3>
+      <div class="top-right">
+        <span class="status-dot"></span>
+        <span>Local Demo</span>
+      </div>
+    </header>
+
+    <section class="content">
+
+      <div class="welcome">
+        <div>
+          <p class="muted">SOCIAL MEDIA WORKSPACE</p>
+          <h1 id="pageTitle">Dashboard</h1>
+          <p>Manage your social presence from one place.</p>
+        </div>
+        <button class="primary-btn" id="createPost">+ Create Post</button>
+      </div>
+
+      <div class="connect-banner">
+        <div>
+          <h3>Connect your Facebook Page</h3>
+          <p>Connect an authorized Facebook Page to access available management features.</p>
+        </div>
+        <button class="light-btn" id="connectBtn">Connect Account</button>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span>Total Posts</span>
+          <h2 id="postCount">0</h2>
+          <small>Saved in this demo</small>
+        </div>
+        <div class="stat-card">
+          <span>Published Posts</span>
+          <h2>0</h2>
+          <small>Live API not connected</small>
+        </div>
+        <div class="stat-card">
+          <span>Engagement</span>
+          <h2>--</h2>
+          <small>Awaiting connection</small>
+        </div>
+        <div class="stat-card">
+          <span>Followers</span>
+          <h2>--</h2>
+          <small>Awaiting connection</small>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <h2>Quick Actions</h2>
+      </div>
+
+      <div class="actions-grid">
+        <button class="action-card" data-action="create">
+          <span>✍️</span>
+          <b>Create Post</b>
+          <small>Write new content</small>
+        </button>
+
+        <button class="action-card" data-action="posts">
+          <span>📋</span>
+          <b>Manage Posts</b>
+          <small>View saved drafts</small>
+        </button>
+
+        <button class="action-card" data-action="insights">
+          <span>📊</span>
+          <b>View Insights</b>
+          <small>Performance overview</small>
+        </button>
+
+        <button class="action-card" data-action="comments">
+          <span>💬</span>
+          <b>Comments</b>
+          <small>Engagement management</small>
+        </button>
+      </div>
+
+      <div class="section-heading">
+        <h2>Recent Posts</h2>
+        <button class="text-btn" id="viewAll">View All</button>
+      </div>
+
+      <div id="recentPosts" class="posts-container">
+        <div class="empty-state">
+          <span>📝</span>
+          <h3>No posts yet</h3>
+          <p>Create your first post to get started.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <footer>Social Page Manager · Version 1.0</footer>
+  </main>
+</div>
+
+<div class="modal" id="postModal">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2>Create Post</h2>
+      <button id="closeModal">✕</button>
+    </div>
+
+    <label>Post Content</label>
+    <textarea id="postText" placeholder="Write something amazing..."></textarea>
+
+    <label>Image URL (Optional)</label>
+    <input id="postImage" type="url" placeholder="https://example.com/image.jpg">
+
+    <button class="primary-btn full-btn" id="savePost">Save Draft</button>
+    <p class="modal-note">This saves a local draft only. It does not publish to Facebook.</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

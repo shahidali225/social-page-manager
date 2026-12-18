@@ -1,0 +1,10 @@
+
+{
+  "name": "Social Page Manager",
+  "short_name": "Social Manager",
+  "description": "Social media management workspace",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#101828"
+}
